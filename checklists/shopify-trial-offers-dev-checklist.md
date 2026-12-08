@@ -35,7 +35,7 @@ Shopify runs three trial routes that people constantly mix up. Use this list bef
 - [ ] For the Stripe Projects CLI, decide trial or paid plan at creation. A paid-plan store has no trial and can't move back to the trial plan.
 - [ ] Log the event that started the clock: claim (partner), save (AI tool) or creation (CLI).
 - [ ] The storefront starts password-protected. A paid plan chosen in the admin removes the password; a CLI store is then launched from the Online Store page.
-- [ ] Charges for a plan chosen during the trial start after the trial ends.
+- [ ] Choosing a paid plan ends the trial, and billing starts right away.
 - [ ] A trial that ends with no plan chosen leaves the store paused. Shopify doesn't extend or reset trials.
 
 ## Checking a live store's own term
